@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KANMANI ❤️</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar fade-in">
+    <h2 class="logo">KANMANI ❤️</h2>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About Her</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="message.html">Message</a></li>
+    </ul>
+</div>
+
+<!-- About Section -->
+<section class="about-section slide-up">
+
+    <div class="about-card zoom-in">
+        
+        <!-- Her photo -->
+        <img src="5.jpeg" alt="Her">
+
+        <h1 style="margin-top: 20px; color:#ff6b9c;">Who is Kanmani? ❤️</h1>
+
+        <p style="margin-top: 15px; line-height: 1.8; font-size: 18px; color:#444;">
+            She is not someone you describe in a single sentence.<br><br>
+
+            She is the quiet softness in a noisy day,  
+            the warmth you feel without a reason,  
+            the kind of presence that makes the world  
+            a little gentler just by being in it.
+
+            <br><br>
+
+            Her smile is not loud —  
+            it’s calm, honest, and real.  
+            The type of smile that slowly fills your heart  
+            instead of overwhelming it.
+
+            <br><br>
+
+            She doesn’t try to be special.  
+            She simply is.  
+            And that’s what makes her different.
+
+            <br><br><br>
+
+            <span style="color:#ff6b9c; font-size:19px; font-weight:600;">
+                — This page is for the girl whose presence feels like peace.
+            </span>
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Background Music -->
+<audio autoplay loop hidden>
+    <source src="music/bg.wav" type="audio/wav">
+</audio>
+
+<!-- Intro Loading Screen -->
+<div id="intro">
+    <h1>KANMANI ❤️</h1>
+</div>
+
+<script>
+window.addEventListener("load", () => {
+    setTimeout(() => {
+        document.getElementById("intro").style.opacity = "0";
+        setTimeout(() => {
+            document.getElementById("intro").style.display = "none";
+        }, 600);
+    }, 1200);
+});
+</script>
+
+<!-- Falling Petals Script -->
+<script>
+const petalsCount = 20;
+
+for (let i = 0; i < petalsCount; i++) {
+    let petal = document.createElement("div");
+    petal.classList.add("petal");
+    petal.style.left = Math.random() * 100 + "vw";
+    petal.style.animationDuration = 3 + Math.random() * 5 + "s";
+    petal.style.opacity = Math.random();
+    document.body.appendChild(petal);
+}
+</script>
+
+</body>
+</html>
